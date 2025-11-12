@@ -1,0 +1,64 @@
+body {
+  font-family: Arial;
+  background-color: white;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: darkblue;
+  margin-bottom: 20px;
+}
+
+form {
+  background-color: white;
+  border: 2px solid black;
+  padding: 20px;
+  width: 600px;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+.section {
+  border: 2px solid #008000;
+  margin-bottom: 20px;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+legend {
+  font-weight: bold;
+  color: #006400;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+select {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  border: 1px solid #666;
+  border-radius: 4px;
+}
+
+.nem {
+  margin-top: 10px;
+}
+
+button {
+  background-color: lightblue;
+  color: black;
+  padding: 10px 20px;
+  border: 2px solid blue;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #a0d4ff;
+}

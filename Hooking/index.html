@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Hooking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hooking</h1>
+
+  <form method="get">
+    <fieldset class="section">
+      <legend>Megrendelő adatai</legend>
+
+      <label for="vezeteknev">Vezetéknév:</label>
+      <input type="text" autofocus maxlength="20" id="vezeteknev" name="vezetéknév" placeholder="Családi neve">
+
+      <label for="keresztnev">Keresztnév:</label>
+      <input type="text" id="keresztnev"  name="keresztnév" placeholder="Keresztneve">
+
+      <div class="nem">
+        <label for="nem">Neme:</label>
+        <input type="radio" name="nem" value="ferfi" > Férfi
+        <input type="radio" name="nem" value="no"> Nő
+      </div>
+    </fieldset>
+
+    <fieldset class="section">
+      <legend>Foglalás adatai</legend>
+
+      <label>Érkezés dátuma:</label>
+      <input type="date" name="erkezes">
+
+      <label>Éjszakák száma:</label>
+      <input type="range" name="ejszakak" form="ejszakak" min="1" max="7" value="5">
+ 
+      <label>Étkezés:</label>
+      <select name="etkezes">
+        <option value="nincs">Nincs</option>
+        <option selected value="reggeli">Reggeli</option>
+        <option value="felpanzio">Félpanzió</option>
+        <option value="teljes">Teljes ellátás</option>
+      </select>
+    </fieldset>
+
+    <fieldset class="section">
+      <legend>Szolgáltatások</legend>
+      <label><input type="checkbox" name="transfer"> Transfer</label>
+      <label><input type="checkbox" name="kesoi"> Kései érkezés</label>
+
+      <label><input type="checkbox" name="korai"> Korai távozás</label>
+    </fieldset>
+
+    <button type="submit">Elküld</button>
+  </form>
+</body>
+</html>
